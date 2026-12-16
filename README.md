@@ -46,3 +46,6 @@ An end-to-end Deep Learning & MLOps project built on the **Wheat-Seeds** dataset
 2. Push the entire repository (including `models/` and `reports/figures/`) to GitHub.
 3. Go to [share.streamlit.io](https://share.streamlit.io), connect your GitHub repository, set the main file path to `app.py`, and click **Deploy**.
 4. Share the generated public URL for live predictions.
+
+## Github repository link: 
+## Deployed model URL: 
