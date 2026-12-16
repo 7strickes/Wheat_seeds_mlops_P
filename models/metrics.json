@@ -1,0 +1,5 @@
+{
+  "test_accuracy": 0.8571,
+  "test_loss": 0.411,
+  "epochs_trained": 40
+}
